@@ -1,5 +1,10 @@
 # DocuSign Native iOS SDK Changelog
 
+## [v4.4.1] - 12/22/2026
+
+### Fixed
+* Captive signing URLs were blocked by a spinner during the SMS authentication flow.
+
 ## [v4.4.0] - 11/19/2026
 
 ### Changed
